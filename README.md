@@ -1,16 +1,13 @@
-## Hi there 👋
+# rayen-cmyk
 
-<!--
-**rayen-cmyk/rayen-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Vibe coder and AI visual artist. I build small, useful tools with AI and make visual work with generative models.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mr Transcribe: a Mac app that turns Arabic interviews into subtitles cut by speaker, with English meanings. Everything runs locally on your Mac.
+
+https://github.com/rayen-cmyk/mr-transcribe
+
+## What I work with
+
+Python, local AI models on Apple silicon, and AI tools for image and video.
